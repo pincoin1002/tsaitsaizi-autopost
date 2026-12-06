@@ -18,13 +18,15 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).parent
-IG = "https://graph.instagram.com/v23.0"
+IG_USER_ID = os.environ.get("IG_USER_ID", "17841439051247427")  # @tsaitsaizi.tw
 TH = "https://graph.threads.net/v1.0"
 TOPIC = "#買菜好方便"
 MEDIA_BASE = os.environ.get("MEDIA_BASE", "https://raw.githubusercontent.com/pincoin1002/tsaitsaizi-autopost/main/media/")
 CTA = "這套貼圖是我做的，LINE 貼圖小舖搜尋「買菜好方便」，4 套連結都在主頁 🛒"
 
-IG_TOKEN = os.environ.get("IG_TOKEN", "")
+IG_TOKEN = os.environ.get("IG_TOKEN", "").strip()
+# Instagram-Login tokens (IGAA...) use graph.instagram.com; Facebook/system-user tokens use graph.facebook.com
+IG = "https://graph.instagram.com/v23.0" if IG_TOKEN.startswith("IG") else "https://graph.facebook.com/v23.0"
 TH_TOKEN = os.environ.get("THREADS_TOKEN", "")
 DRY = os.environ.get("DRY_RUN") == "1"
 ONLY = os.environ.get("ONLY", "")
@@ -55,8 +57,7 @@ def wait(get_status, ok, bad, label, tries=40, gap=15):
 def post_instagram(entry):
     path = ROOT / "media" / entry["media"]
     caption = f"{entry['text']}\n\n{TOPIC} {entry['tags']}"
-    me = call("GET", f"{IG}/me", params={"fields": "user_id,username", "access_token": IG_TOKEN})
-    uid = me.get("user_id") or me["id"]
+    uid = IG_USER_ID
     c = call("POST", f"{IG}/{uid}/media", data={
         "media_type": "REELS", "upload_type": "resumable", "caption": caption,
         "share_to_feed": "true", "access_token": IG_TOKEN})
@@ -116,7 +117,7 @@ def post_threads(entry, video_url):
 
 def refresh_tokens():
     for name, url, grant, tok in (
-        ("IG", "https://graph.instagram.com/refresh_access_token", "ig_refresh_token", IG_TOKEN),
+        ("IG", "https://graph.instagram.com/refresh_access_token", "ig_refresh_token", IG_TOKEN if IG_TOKEN.startswith("IG") else ""),
         ("Threads", "https://graph.threads.net/refresh_access_token", "th_refresh_token", TH_TOKEN),
     ):
         if not tok:
