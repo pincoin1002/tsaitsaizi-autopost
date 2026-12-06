@@ -80,9 +80,23 @@ def post_instagram(entry):
 
 def post_threads(entry, video_url):
     text = f"{entry['text']}\n\n{TOPIC}"
-    c = call("POST", f"{TH}/me/threads", data={
-        "media_type": "VIDEO", "video_url": video_url, "text": text, "is_made_with_ai": "true",
-        "crossreshare_to_ig": "true" if not IG_TOKEN else "false", "access_token": TH_TOKEN})
+    base = {"media_type": "VIDEO", "video_url": video_url, "text": text, "access_token": TH_TOKEN}
+    attempts = [
+        dict(base, is_made_with_ai="true", crossreshare_to_ig="true") if not IG_TOKEN else dict(base, is_made_with_ai="true"),
+        dict(base, is_made_with_ai="true"),
+        base,
+    ]
+    c = None
+    for i, payload in enumerate(attempts):
+        try:
+            c = call("POST", f"{TH}/me/threads", data=payload)
+            extras = sorted(set(payload) - set(base))
+            print("Threads container created with extras:", extras or "none")
+            break
+        except RuntimeError as e:
+            if "'code': 10" not in str(e) or i == len(attempts) - 1:
+                raise
+            print("Retrying without optional params:", e)
     cid = c["id"]
     wait(lambda: call("GET", f"{TH}/{cid}", params={"fields": "status,error_message", "access_token": TH_TOKEN})["status"],
          {"FINISHED"}, {"ERROR", "EXPIRED"}, "Threads")
