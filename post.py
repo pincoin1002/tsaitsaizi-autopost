@@ -1,0 +1,147 @@
+"""Daily auto-poster for @tsaitsaizi.tw (Instagram Reels + Threads).
+
+Flow per run:
+  1. Pick today's entry (Asia/Taipei) from schedule.json, skip if already in posted.json.
+  2. Instagram: resumable upload of the local mp4 -> wait FINISHED -> publish -> first comment (CTA).
+  3. Threads: reuse the published reel's public media_url as video_url -> wait -> publish -> reply (CTA).
+  4. Refresh both long-lived tokens (keeps them alive; 60-day expiry).
+Env: IG_TOKEN, THREADS_TOKEN (required); FORCE_DATE=YYYY-MM-DD, DRY_RUN=1, ONLY=ig|threads (optional).
+"""
+import datetime as dt
+import json
+import os
+import sys
+import time
+from pathlib import Path
+
+import requests
+
+ROOT = Path(__file__).parent
+IG = "https://graph.instagram.com/v23.0"
+TH = "https://graph.threads.net/v1.0"
+TOPIC = "#買菜好方便"
+CTA = "這套貼圖是我做的，LINE 貼圖小舖搜尋「買菜好方便」，4 套連結都在主頁 🛒"
+
+IG_TOKEN = os.environ.get("IG_TOKEN", "")
+TH_TOKEN = os.environ.get("THREADS_TOKEN", "")
+DRY = os.environ.get("DRY_RUN") == "1"
+ONLY = os.environ.get("ONLY", "")
+
+
+def call(method, url, **kw):
+    r = requests.request(method, url, timeout=120, **kw)
+    try:
+        data = r.json()
+    except ValueError:
+        data = {"raw": r.text}
+    if r.status_code >= 400 or "error" in data:
+        raise RuntimeError(f"{method} {url.split('?')[0]} -> {r.status_code} {data}")
+    return data
+
+
+def wait(get_status, ok, bad, label, tries=40, gap=15):
+    for _ in range(tries):
+        st = get_status()
+        if st in ok:
+            return
+        if st in bad:
+            raise RuntimeError(f"{label} processing failed: {st}")
+        time.sleep(gap)
+    raise RuntimeError(f"{label} processing timed out")
+
+
+def post_instagram(entry):
+    path = ROOT / "media" / entry["media"]
+    caption = f"{entry['text']}\n\n{TOPIC} {entry['tags']}"
+    me = call("GET", f"{IG}/me", params={"fields": "user_id,username", "access_token": IG_TOKEN})
+    uid = me.get("user_id") or me["id"]
+    c = call("POST", f"{IG}/{uid}/media", data={
+        "media_type": "REELS", "upload_type": "resumable", "caption": caption,
+        "share_to_feed": "true", "access_token": IG_TOKEN})
+    cid = c["id"]
+    size = path.stat().st_size
+    with open(path, "rb") as f:
+        call("POST", c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/v23.0/{cid}",
+             headers={"Authorization": f"OAuth {IG_TOKEN}", "offset": "0", "file_size": str(size)},
+             data=f)
+    wait(lambda: call("GET", f"{IG}/{cid}", params={"fields": "status_code", "access_token": IG_TOKEN})["status_code"],
+         {"FINISHED"}, {"ERROR", "EXPIRED"}, "IG")
+    mid = call("POST", f"{IG}/{uid}/media_publish", data={"creation_id": cid, "access_token": IG_TOKEN})["id"]
+    try:
+        call("POST", f"{IG}/{mid}/comments", data={"message": CTA, "access_token": IG_TOKEN})
+    except RuntimeError as e:
+        print("IG comment skipped:", e)
+    info = call("GET", f"{IG}/{mid}", params={"fields": "media_url,permalink", "access_token": IG_TOKEN})
+    print("IG posted:", info.get("permalink"))
+    return mid, info.get("media_url")
+
+
+def post_threads(entry, video_url):
+    text = f"{entry['text']}\n\n{TOPIC}"
+    c = call("POST", f"{TH}/me/threads", data={
+        "media_type": "VIDEO", "video_url": video_url, "text": text, "access_token": TH_TOKEN})
+    cid = c["id"]
+    wait(lambda: call("GET", f"{TH}/{cid}", params={"fields": "status,error_message", "access_token": TH_TOKEN})["status"],
+         {"FINISHED"}, {"ERROR", "EXPIRED"}, "Threads")
+    pid = call("POST", f"{TH}/me/threads_publish", data={"creation_id": cid, "access_token": TH_TOKEN})["id"]
+    try:
+        time.sleep(5)
+        r = call("POST", f"{TH}/me/threads", data={
+            "media_type": "TEXT", "text": CTA, "reply_to_id": pid, "access_token": TH_TOKEN})
+        time.sleep(5)
+        call("POST", f"{TH}/me/threads_publish", data={"creation_id": r["id"], "access_token": TH_TOKEN})
+    except RuntimeError as e:
+        print("Threads reply skipped:", e)
+    link = call("GET", f"{TH}/{pid}", params={"fields": "permalink", "access_token": TH_TOKEN}).get("permalink")
+    print("Threads posted:", link)
+    return pid
+
+
+def refresh_tokens():
+    for name, url, grant, tok in (
+        ("IG", "https://graph.instagram.com/refresh_access_token", "ig_refresh_token", IG_TOKEN),
+        ("Threads", "https://graph.threads.net/refresh_access_token", "th_refresh_token", TH_TOKEN),
+    ):
+        if not tok:
+            continue
+        try:
+            d = call("GET", url, params={"grant_type": grant, "access_token": tok})
+            days = int(d.get("expires_in", 0)) // 86400
+            same = d.get("access_token") == tok
+            print(f"{name} token refreshed, valid ~{days} days{'' if same else ' (NEW TOKEN STRING: update secret)'}")
+        except RuntimeError as e:
+            print(f"{name} token refresh failed:", e)
+
+
+def main():
+    today = os.environ.get("FORCE_DATE") or dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date().isoformat()
+    sched = json.loads((ROOT / "schedule.json").read_text())
+    log_path = ROOT / "posted.json"
+    log = json.loads(log_path.read_text()) if log_path.exists() else {}
+    entry = next((e for e in sched if e["date"] == today), None)
+    if not entry:
+        print(f"No post scheduled for {today}")
+        refresh_tokens()
+        return
+    done = log.get(today, {})
+    print(f"{today}: {entry['media']}")
+    if DRY:
+        print(json.dumps(entry, ensure_ascii=False, indent=2))
+        return
+    if ONLY != "threads" and "ig" not in done:
+        mid, url = post_instagram(entry)
+        done["ig"], done["ig_media_url"] = mid, url
+        log[today] = done
+        log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
+    if ONLY != "ig" and "threads" not in done:
+        url = done.get("ig_media_url")
+        if not url:
+            sys.exit("No public video URL from IG; cannot post to Threads")
+        done["threads"] = post_threads(entry, url)
+        log[today] = done
+        log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
+    refresh_tokens()
+
+
+if __name__ == "__main__":
+    main()
