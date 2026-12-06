@@ -3,6 +3,8 @@ name: daily-post
 on:
   schedule:
     - cron: "3 12 * * *"   # 20:03 Asia/Taipei
+  push:
+    paths: ["run-now.txt"]   # edit this file to post today's entry immediately
   workflow_dispatch:
     inputs:
       force_date:
