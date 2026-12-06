@@ -3,9 +3,10 @@
 Flow per run:
   1. Pick today's entry (Asia/Taipei) from schedule.json, skip if already in posted.json.
   2. Instagram: resumable upload of the local mp4 -> wait FINISHED -> publish -> first comment (CTA).
-  3. Threads: reuse the published reel's public media_url as video_url -> wait -> publish -> reply (CTA).
+  3. Threads: video_url from this public repo -> wait -> publish -> reply (CTA).
+     Without IG_TOKEN, the Threads post is also cross-shared to the linked IG account as a Story.
   4. Refresh both long-lived tokens (keeps them alive; 60-day expiry).
-Env: IG_TOKEN, THREADS_TOKEN (required); FORCE_DATE=YYYY-MM-DD, DRY_RUN=1, ONLY=ig|threads (optional).
+Env: THREADS_TOKEN (required), IG_TOKEN (optional, enables IG Reels); FORCE_DATE=YYYY-MM-DD, DRY_RUN=1, ONLY=ig|threads (optional).
 """
 import datetime as dt
 import json
@@ -20,6 +21,7 @@ ROOT = Path(__file__).parent
 IG = "https://graph.instagram.com/v23.0"
 TH = "https://graph.threads.net/v1.0"
 TOPIC = "#買菜好方便"
+MEDIA_BASE = os.environ.get("MEDIA_BASE", "https://raw.githubusercontent.com/pincoin1002/tsaitsaizi-autopost/main/media/")
 CTA = "這套貼圖是我做的，LINE 貼圖小舖搜尋「買菜好方便」，4 套連結都在主頁 🛒"
 
 IG_TOKEN = os.environ.get("IG_TOKEN", "")
@@ -79,7 +81,8 @@ def post_instagram(entry):
 def post_threads(entry, video_url):
     text = f"{entry['text']}\n\n{TOPIC}"
     c = call("POST", f"{TH}/me/threads", data={
-        "media_type": "VIDEO", "video_url": video_url, "text": text, "access_token": TH_TOKEN})
+        "media_type": "VIDEO", "video_url": video_url, "text": text, "is_made_with_ai": "true",
+        "crossreshare_to_ig": "true" if not IG_TOKEN else "false", "access_token": TH_TOKEN})
     cid = c["id"]
     wait(lambda: call("GET", f"{TH}/{cid}", params={"fields": "status,error_message", "access_token": TH_TOKEN})["status"],
          {"FINISHED"}, {"ERROR", "EXPIRED"}, "Threads")
@@ -128,16 +131,13 @@ def main():
     if DRY:
         print(json.dumps(entry, ensure_ascii=False, indent=2))
         return
-    if ONLY != "threads" and "ig" not in done:
+    if IG_TOKEN and ONLY != "threads" and "ig" not in done:
         mid, url = post_instagram(entry)
         done["ig"], done["ig_media_url"] = mid, url
         log[today] = done
         log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
-    if ONLY != "ig" and "threads" not in done:
-        url = done.get("ig_media_url")
-        if not url:
-            sys.exit("No public video URL from IG; cannot post to Threads")
-        done["threads"] = post_threads(entry, url)
+    if TH_TOKEN and ONLY != "ig" and "threads" not in done:
+        done["threads"] = post_threads(entry, MEDIA_BASE + entry["media"])
         log[today] = done
         log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
     refresh_tokens()
