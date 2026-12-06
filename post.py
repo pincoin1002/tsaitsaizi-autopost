@@ -56,7 +56,9 @@ def wait(get_status, ok, bad, label, tries=40, gap=15):
 
 def post_instagram(entry):
     path = ROOT / "media" / entry["media"]
-    caption = f"{entry['text']}\n\n{TOPIC} {entry['tags']}"
+    topic = "#" + entry.get("topic", "LINE貼圖")
+    tags = " ".join([topic] + [x for x in entry["tags"].split() if x != topic])
+    caption = f"{entry['text']}\n\n{tags}"
     uid = IG_USER_ID
     c = call("POST", f"{IG}/{uid}/media", data={
         "media_type": "REELS", "upload_type": "resumable", "caption": caption,
@@ -80,8 +82,9 @@ def post_instagram(entry):
 
 
 def post_threads(entry, video_url):
-    text = f"{entry['text']}\n\n{TOPIC}"
-    base = {"media_type": "VIDEO", "video_url": video_url, "text": text, "access_token": TH_TOKEN}
+    text = entry["text"]
+    base = {"media_type": "VIDEO", "video_url": video_url, "text": text,
+            "topic_tag": entry.get("topic", "LINE貼圖"), "access_token": TH_TOKEN}
     attempts = [
         dict(base, is_made_with_ai="true", crossreshare_to_ig="true") if not IG_TOKEN else dict(base, is_made_with_ai="true"),
         dict(base, is_made_with_ai="true"),
