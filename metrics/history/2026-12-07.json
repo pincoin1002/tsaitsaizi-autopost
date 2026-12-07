@@ -1,0 +1,49 @@
+{
+ "collected_at": "2026-12-07T16:45+08:00",
+ "account": {
+  "ig": {
+   "followers_count": 0,
+   "follows_count": 0,
+   "media_count": 1
+  },
+  "threads": {
+   "followers_count": 0,
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0
+  }
+ },
+ "posts": [
+  {
+   "date": "2026-12-06",
+   "media": "b2_18_overview_grid.mp4",
+   "hook": "叫家人買菜最怕聽到",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DgnECgutJ8C/"
+   },
+   "threads": {
+    "views": 2,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgnKMXUhS9t"
+   }
+  }
+ ],
+ "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action"
+ ]
+}
