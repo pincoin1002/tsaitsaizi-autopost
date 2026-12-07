@@ -146,6 +146,10 @@ def main():
         return
     done = log.get(today, {})
     print(f"{today}: {entry['media']}")
+    now_tw = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not os.environ.get("FORCE_DATE") and now_tw.hour < 20:
+        print("Scheduled run before 20:00 Taipei; skipping")
+        return
     if DRY:
         print(json.dumps(entry, ensure_ascii=False, indent=2))
         return

@@ -2,7 +2,8 @@ name: daily-metrics
 
 on:
   schedule:
-    - cron: "27 0 * * *"   # 08:27 Asia/Taipei, before the 09:00 report
+    - cron: "5,25 0 * * *"   # 08:05 / 08:25 Asia/Taipei (retries in case GitHub delays one)
+    - cron: "45 23 * * *"     # 07:45 Asia/Taipei
   push:
     paths: ["metrics-now.txt"]
   workflow_dispatch:

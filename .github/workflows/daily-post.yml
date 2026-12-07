@@ -2,7 +2,9 @@ name: daily-post
 
 on:
   schedule:
-    - cron: "3 12 * * *"   # 20:03 Asia/Taipei
+    # GitHub cron can be delayed by hours on small repos, so try every 20 min from 20:03 to 23:43;
+    # posted.json makes later runs no-ops once today's post is out.
+    - cron: "3,23,43 12-15 * * *"
   push:
     paths: ["run-now.txt"]   # edit this file to post today's entry immediately
   workflow_dispatch:
