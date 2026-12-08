@@ -11,6 +11,7 @@ Env: THREADS_TOKEN (required), IG_TOKEN (optional, enables IG Reels); FORCE_DATE
 import datetime as dt
 import json
 import os
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -146,10 +147,23 @@ def main():
         return
     done = log.get(today, {})
     print(f"{today}: {entry['media']}")
-    now_tw = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not os.environ.get("FORCE_DATE") and now_tw.hour < 20:
-        print("Scheduled run before 20:00 Taipei; skipping")
-        return
+    tz = dt.timezone(dt.timedelta(hours=8))
+    hh, mm = map(int, entry.get("time", "20:00").split(":"))
+    target = dt.datetime.combine(dt.date.fromisoformat(today), dt.time(hh, mm), tz)
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not os.environ.get("FORCE_DATE"):
+        if ("ig" in done or not IG_TOKEN) and ("threads" in done or not TH_TOKEN):
+            print("Already posted today")
+            return
+        wait = (target - dt.datetime.now(tz)).total_seconds()
+        if wait > 5.5 * 3600:
+            print(f"Too early (post time {entry.get('time', '20:00')}); skipping")
+            return
+        if wait > 0:
+            print(f"Waiting {int(wait)} s until {target:%H:%M}")
+            time.sleep(wait)
+            subprocess.run(["git", "pull", "--rebase", "-q"], cwd=ROOT)
+            log = json.loads(log_path.read_text()) if log_path.exists() else {}
+            done = log.get(today, {})
     if DRY:
         print(json.dumps(entry, ensure_ascii=False, indent=2))
         return

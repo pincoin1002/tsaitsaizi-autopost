@@ -3,7 +3,7 @@ name: daily-post
 on:
   schedule:
     # GitHub cron on this repo fires hours late or not at all, so start a run every hour all day.
-    # A run that starts before 20:00 Taipei waits (up to ~5.5 h) and posts at 20:00;
+    # A run that starts up to ~5.5 h before the post time (schedule.json "time", default 20:00 Taipei) waits and posts on time;
     # posted.json makes every other run a no-op once today's post is out.
     - cron: "17 * * * *"
   push:
@@ -35,14 +35,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Wait for 20:00 Taipei
-        if: github.event_name == 'schedule'
-        run: |
-          now=$(date -u +%s)
-          target=$(TZ=Asia/Taipei date -d "today 20:00" +%s)
-          wait=$((target - now))
-          if [ "$wait" -gt 0 ] && [ "$wait" -lt 19800 ]; then echo "sleeping $wait s"; sleep "$wait"; fi
-          git pull --rebase -q || true
       - name: Post
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
@@ -57,7 +49,7 @@ jobs:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
         run: |
           h=$(TZ=Asia/Taipei date +%H)
-          if [ "$GITHUB_EVENT_NAME" != "schedule" ] || [ "$h" -ge 20 ]; then python metrics.py > /dev/null || true; fi
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ] || [ "$h" -ge 12 ]; then python metrics.py > /dev/null || true; fi
       - name: Save log
         if: always()
         run: |
