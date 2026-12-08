@@ -2,9 +2,10 @@ name: daily-post
 
 on:
   schedule:
-    # GitHub cron can be delayed by hours on small repos, so try every 20 min from 20:03 to 23:43;
-    # posted.json makes later runs no-ops once today's post is out.
-    - cron: "3,23,43 12-15 * * *"
+    # GitHub cron on this repo fires hours late or not at all, so start a run every hour all day.
+    # A run that starts before 20:00 Taipei waits (up to ~5.5 h) and posts at 20:00;
+    # posted.json makes every other run a no-op once today's post is out.
+    - cron: "17 * * * *"
   push:
     paths: ["run-now.txt"]   # edit this file to post today's entry immediately
   workflow_dispatch:
@@ -20,18 +21,28 @@ on:
 permissions:
   contents: write
 
-concurrency: daily-post
+concurrency:
+  group: daily-post
+  cancel-in-progress: false
 
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests
+      - name: Wait for 20:00 Taipei
+        if: github.event_name == 'schedule'
+        run: |
+          now=$(date -u +%s)
+          target=$(TZ=Asia/Taipei date -d "today 20:00" +%s)
+          wait=$((target - now))
+          if [ "$wait" -gt 0 ] && [ "$wait" -lt 19800 ]; then echo "sleeping $wait s"; sleep "$wait"; fi
+          git pull --rebase -q || true
       - name: Post
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
@@ -44,7 +55,9 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
-        run: python metrics.py > /dev/null || true
+        run: |
+          h=$(TZ=Asia/Taipei date +%H)
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ] || [ "$h" -ge 20 ]; then python metrics.py > /dev/null || true; fi
       - name: Save log
         if: always()
         run: |
