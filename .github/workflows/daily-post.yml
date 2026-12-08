@@ -50,6 +50,12 @@ jobs:
         run: |
           h=$(TZ=Asia/Taipei date +%H)
           if [ "$GITHUB_EVENT_NAME" != "schedule" ] || [ "$h" -ge 12 ]; then python metrics.py > /dev/null || true; fi
+      - name: Repost under-performers (off unless growth.json repost.enabled)
+        if: always()
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+        run: python repost.py || true
       - name: Save log
         if: always()
         run: |

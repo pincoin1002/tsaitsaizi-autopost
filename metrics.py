@@ -54,6 +54,46 @@ def _val(row):
     return vals[-1].get("value")
 
 
+def _followers(rep):
+    a = rep.get("account", {})
+    return (a.get("threads", {}).get("followers_count") or 0), (a.get("ig", {}).get("followers_count") or 0)
+
+
+def growth(report, hist_dir, now):
+    """Follower trend vs growth.json targets, plus 12:30 vs 20:00 slot comparison."""
+    cfg = json.loads((ROOT / "growth.json").read_text())
+    series = {}
+    for f in sorted(hist_dir.glob("*.json")):
+        try:
+            series[f.stem] = _followers(json.loads(f.read_text()))
+        except ValueError:
+            pass
+    today = now.date().isoformat()
+    series[today] = _followers(report)
+    days = sorted(series)
+    tot = {d: sum(series[d]) for d in days}
+
+    def delta(n):
+        past = [d for d in days if d <= (now.date() - dt.timedelta(days=n)).isoformat()]
+        return tot[today] - tot[past[-1]] if past else None
+
+    nxt = next((t for t in cfg["targets"] if t["date"] >= today), cfg["targets"][-1])
+    left = max((dt.date.fromisoformat(nxt["date"]) - now.date()).days, 1)
+    slots = {}
+    for r in report["posts"]:
+        v = (r.get("threads") or {}).get("views")
+        if v is not None and r["date"] < today:
+            slots.setdefault(r.get("time", "20:00"), []).append(v)
+    return {
+        "threads_followers": series[today][0], "ig_followers": series[today][1], "total": tot[today],
+        "delta_1d": delta(1), "delta_7d": delta(7),
+        "next_target": nxt, "need_per_day": round(max(nxt["followers"] - tot[today], 0) / left, 1),
+        "series_14d": [{"date": d, "threads": series[d][0], "ig": series[d][1]} for d in days[-14:]],
+        "slot_avg_threads_views": {k: {"posts": len(v), "avg": round(sum(v) / len(v), 1)} for k, v in slots.items()},
+        "repost_enabled": cfg["repost"]["enabled"],
+    }
+
+
 def main():
     now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
     sched = {e["date"]: e for e in json.loads((ROOT / "schedule.json").read_text())}
@@ -76,7 +116,8 @@ def main():
 
     for date, ids in sorted(posted.items()):
         e = sched.get(date, {})
-        row = {"date": date, "media": e.get("media"), "hook": (e.get("text") or "").split("\n")[0]}
+        row = {"date": date, "media": e.get("media"), "hook": (e.get("text") or "").split("\n")[0],
+               "time": e.get("time", "20:00"), "topic": e.get("topic")}
         if IG_TOKEN and ids.get("ig"):
             base = get(f"{IG}/{ids['ig']}", fields="like_count,comments_count,permalink", access_token=IG_TOKEN) or {}
             ig = {"likes": base.get("like_count"), "comments": base.get("comments_count"), "url": base.get("permalink")}
@@ -87,10 +128,14 @@ def main():
             th = insights(f"{TH}/{ids['threads']}/insights", ["views", "likes", "replies", "reposts", "quotes", "shares"], TH_TOKEN)
             p = get(f"{TH}/{ids['threads']}", fields="permalink", access_token=TH_TOKEN) or {}
             th["url"] = p.get("permalink")
+            if date >= (now.date() - dt.timedelta(days=7)).isoformat():  # comments from other people, for reply drafts
+                rp = get(f"{TH}/{ids['threads']}/replies", fields="id,text,username,timestamp,permalink", access_token=TH_TOKEN) or {}
+                th["comments"] = [c for c in rp.get("data", []) if c.get("username") != me.get("username")]
             row["threads"] = th
         report["posts"].append(row)
 
     out = ROOT / "metrics"
+    report["growth"] = growth(report, out / "history", now)
     (out / "history").mkdir(parents=True, exist_ok=True)
     txt = json.dumps(report, ensure_ascii=False, indent=1)
     (out / "latest.json").write_text(txt)

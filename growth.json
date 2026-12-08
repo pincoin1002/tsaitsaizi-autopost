@@ -1,0 +1,12 @@
+{
+ "start": "2026-12-09",
+ "targets": [
+  {"date": "2026-12-31", "followers": 50},
+  {"date": "2027-01-31", "followers": 200},
+  {"date": "2027-02-28", "followers": 500},
+  {"date": "2027-03-31", "followers": 1000}
+ ],
+ "daily_replies_goal": 5,
+ "time_test": {"from": "2026-12-10", "to": "2027-01-07", "slots": ["12:30", "20:00"]},
+ "repost": {"enabled": false, "min_followers": 300, "weekly_cap": 2, "min_age_h": 18, "max_age_h": 30, "below_median_ratio": 0.5}
+}
