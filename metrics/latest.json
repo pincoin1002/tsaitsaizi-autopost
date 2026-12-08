@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-08T18:46+08:00",
+ "collected_at": "2026-12-09T04:37+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -20,6 +20,8 @@
    "date": "2026-12-06",
    "media": "b2_18_overview_grid.mp4",
    "hook": "叫家人買菜最怕聽到",
+   "time": "20:00",
+   "topic": "LINE貼圖",
    "ig": {
     "likes": 1,
     "comments": 1,
@@ -32,13 +34,16 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgnKMXUhS9t"
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgnKMXUhS9t",
+    "comments": []
    }
   },
   {
    "date": "2026-12-07",
    "media": "b2_02_chat_scallion.mp4",
    "hook": "蔥跟韭菜到底誰分得出來",
+   "time": "20:00",
+   "topic": "貼圖",
    "ig": {
     "likes": 4,
     "comments": 1,
@@ -51,7 +56,8 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgpZjQ-SetK"
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgpZjQ-SetK",
+    "comments": []
    }
   }
  ],
@@ -71,5 +77,46 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action"
- ]
+ ],
+ "growth": {
+  "threads_followers": 0,
+  "ig_followers": 0,
+  "total": 0,
+  "delta_1d": 0,
+  "delta_7d": null,
+  "next_target": {
+   "date": "2026-12-31",
+   "followers": 50
+  },
+  "need_per_day": 2.3,
+  "series_14d": [
+   {
+    "date": "2026-12-06",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-07",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-08",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-09",
+    "threads": 0,
+    "ig": 0
+   }
+  ],
+  "slot_avg_threads_views": {
+   "20:00": {
+    "posts": 2,
+    "avg": 6.0
+   }
+  },
+  "repost_enabled": false
+ }
 }
