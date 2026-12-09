@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-09T12:31+08:00",
+ "collected_at": "2026-12-09T15:59+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -8,7 +8,7 @@
   },
   "threads": {
    "followers_count": 0,
-   "views": 11,
+   "views": 13,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -67,12 +67,12 @@
    "time": "12:30",
    "topic": "猜謎",
    "ig": {
-    "likes": 0,
+    "likes": 3,
     "comments": 1,
     "url": "https://www.instagram.com/reel/DgtuV2oB_UF/"
    },
    "threads": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
