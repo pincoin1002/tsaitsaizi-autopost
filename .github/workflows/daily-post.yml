@@ -75,4 +75,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           [ "${{ job.status }}" = "success" ] || sleep 1800   # back off after a failure instead of looping fast
-          gh workflow run daily-post.yml --repo "$GITHUB_REPOSITORY" -f chain=1
+          gh workflow run daily-post.yml --repo "$GITHUB_REPOSITORY" --ref main -f chain=1
