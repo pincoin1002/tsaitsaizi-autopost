@@ -135,6 +135,16 @@ def refresh_tokens():
             print(f"{name} token refresh failed:", e)
 
 
+WINDOW = 5.2 * 3600  # a run this close to the post time waits for it itself
+
+
+def nap(seconds):
+    s = max(0, min(seconds, 5 * 3600))
+    if s and not DRY:
+        print(f"Napping {int(s)} s before handing over to the next run")
+        time.sleep(s)
+
+
 def main():
     today = os.environ.get("FORCE_DATE") or dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).date().isoformat()
     sched = json.loads((ROOT / "schedule.json").read_text())
@@ -144,19 +154,30 @@ def main():
     if not entry:
         print(f"No post scheduled for {today}")
         refresh_tokens()
+        if os.environ.get("CHAIN") == "1":
+            nap(3600)
         return
     done = log.get(today, {})
     print(f"{today}: {entry['media']}")
     tz = dt.timezone(dt.timedelta(hours=8))
     hh, mm = map(int, entry.get("time", "20:00").split(":"))
     target = dt.datetime.combine(dt.date.fromisoformat(today), dt.time(hh, mm), tz)
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not os.environ.get("FORCE_DATE"):
+    scheduled = (os.environ.get("GITHUB_EVENT_NAME") == "schedule" or os.environ.get("CHAIN") == "1") and not os.environ.get("FORCE_DATE")
+    if scheduled:
+        # GitHub cron fires about once a day at a random hour, so every run ends by starting a successor (see workflow).
+        # A run that is too early naps (max 5 h) and lets its successor do the timed wait.
         if ("ig" in done or not IG_TOKEN) and ("threads" in done or not TH_TOKEN):
             print("Already posted today")
+            nxt = next((e for e in sched if e["date"] > today), None)
+            if nxt:
+                h2, m2 = map(int, nxt.get("time", "20:00").split(":"))
+                t2 = dt.datetime.combine(dt.date.fromisoformat(nxt["date"]), dt.time(h2, m2), tz)
+                nap((t2 - dt.datetime.now(tz)).total_seconds() - WINDOW)
             return
         wait = (target - dt.datetime.now(tz)).total_seconds()
-        if wait > 5.5 * 3600:
-            print(f"Too early (post time {entry.get('time', '20:00')}); skipping")
+        if wait > WINDOW:
+            print(f"Too early (post time {entry.get('time', '20:00')})")
+            nap(wait - WINDOW)
             return
         if wait > 0:
             print(f"Waiting {int(wait)} s until {target:%H:%M}")

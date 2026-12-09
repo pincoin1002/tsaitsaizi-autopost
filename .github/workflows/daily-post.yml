@@ -17,9 +17,14 @@ on:
         description: "1 = print only"
         required: false
         default: "0"
+      chain:
+        description: "1 = behave like a scheduled run (set by the self-restarting chain)"
+        required: false
+        default: "0"
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: daily-post
@@ -41,6 +46,7 @@ jobs:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           FORCE_DATE: ${{ inputs.force_date }}
           DRY_RUN: ${{ inputs.dry_run }}
+          CHAIN: ${{ inputs.chain }}
         run: python post.py
       - name: Collect metrics (backup for the morning report)
         if: always()
@@ -62,4 +68,11 @@ jobs:
           git config user.name "autopost-bot"
           git config user.email "autopost-bot@users.noreply.github.com"
           git add posted.json metrics 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "log $(date -u +%F)" && git push)
+          git diff --cached --quiet || (git commit -m "log $(date -u +%F)" && git pull --rebase && git push)
+      - name: Start the next run (cron alone is unreliable; concurrency keeps at most one waiting)
+        if: always() && inputs.force_date == '' && inputs.dry_run != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ "${{ job.status }}" = "success" ] || sleep 1800   # back off after a failure instead of looping fast
+          gh workflow run daily-post.yml --repo "$GITHUB_REPOSITORY" -f chain=1

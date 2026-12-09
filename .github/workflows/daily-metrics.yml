@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 
-concurrency: daily-post
+concurrency: daily-metrics
 
 jobs:
   collect:
