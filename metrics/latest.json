@@ -1,14 +1,14 @@
 {
- "collected_at": "2026-12-09T04:37+08:00",
+ "collected_at": "2026-12-09T12:31+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
    "follows_count": 0,
-   "media_count": 2
+   "media_count": 3
   },
   "threads": {
    "followers_count": 0,
-   "views": 0,
+   "views": 11,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -28,7 +28,7 @@
     "url": "https://www.instagram.com/reel/DgnECgutJ8C/"
    },
    "threads": {
-    "views": 2,
+    "views": 5,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -50,7 +50,7 @@
     "url": "https://www.instagram.com/reel/DgpZfUqoK8G/"
    },
    "threads": {
-    "views": 10,
+    "views": 13,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -59,9 +59,38 @@
     "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgpZjQ-SetK",
     "comments": []
    }
+  },
+  {
+   "date": "2026-12-09",
+   "media": "b2_14_guess_veg.mp4",
+   "hook": "三題，全對算你厲害",
+   "time": "12:30",
+   "topic": "猜謎",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DgtuV2oB_UF/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgtuaLkwfgZ",
+    "comments": []
+   }
   }
  ],
  "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -114,7 +143,7 @@
   "slot_avg_threads_views": {
    "20:00": {
     "posts": 2,
-    "avg": 6.0
+    "avg": 9.0
    }
   },
   "repost_enabled": false
