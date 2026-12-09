@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-09T19:00+08:00",
+ "collected_at": "2026-12-10T01:43+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -117,7 +117,7 @@
    "date": "2026-12-31",
    "followers": 50
   },
-  "need_per_day": 2.3,
+  "need_per_day": 2.4,
   "series_14d": [
    {
     "date": "2026-12-06",
@@ -138,12 +138,21 @@
     "date": "2026-12-09",
     "threads": 0,
     "ig": 0
+   },
+   {
+    "date": "2026-12-10",
+    "threads": 0,
+    "ig": 0
    }
   ],
   "slot_avg_threads_views": {
    "20:00": {
     "posts": 2,
     "avg": 9.0
+   },
+   "12:30": {
+    "posts": 1,
+    "avg": 2.0
    }
   },
   "repost_enabled": false
