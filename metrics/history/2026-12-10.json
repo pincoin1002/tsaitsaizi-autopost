@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-10T07:18+08:00",
+ "collected_at": "2026-12-10T12:31+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
    "follows_count": 0,
-   "media_count": 3
+   "media_count": 4
   },
   "threads": {
    "followers_count": 0,
@@ -81,9 +81,38 @@
     "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgtuaLkwfgZ",
     "comments": []
    }
+  },
+  {
+   "date": "2026-12-10",
+   "media": "c2_breakfast.mp4",
+   "hook": "用貼圖開一間早餐店",
+   "time": "12:30",
+   "topic": "美食",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DgwTIeZBkoB/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgwTNWAla2W",
+    "comments": []
+   }
   }
  ],
  "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
