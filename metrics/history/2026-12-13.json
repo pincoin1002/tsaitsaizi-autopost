@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-13T20:01+08:00",
+ "collected_at": "2026-12-13T21:08+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -8,7 +8,7 @@
   },
   "threads": {
    "followers_count": 0,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -155,12 +155,12 @@
    "time": "20:00",
    "topic": "貼圖",
    "ig": {
-    "likes": 0,
+    "likes": 2,
     "comments": 1,
     "url": "https://www.instagram.com/reel/Dg41BFPuYRv/"
    },
    "threads": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
