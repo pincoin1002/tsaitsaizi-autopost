@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-13T18:19+08:00",
+ "collected_at": "2026-12-13T20:01+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
    "follows_count": 0,
-   "media_count": 6
+   "media_count": 7
   },
   "threads": {
    "followers_count": 0,
@@ -147,9 +147,38 @@
     "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dg1cyz8tAYH",
     "comments": []
    }
+  },
+  {
+   "date": "2026-12-13",
+   "media": "v2_02_chat_two_endings.mp4",
+   "hook": "叫另一半買豆腐的兩種下場",
+   "time": "20:00",
+   "topic": "貼圖",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/Dg41BFPuYRv/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dg41FSYouqX",
+    "comments": []
+   }
   }
  ],
  "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
