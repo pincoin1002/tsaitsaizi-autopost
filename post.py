@@ -135,6 +135,38 @@ def refresh_tokens():
             print(f"{name} token refresh failed:", e)
 
 
+def find_existing(today, entry):
+    """Guard against double posting when posted.json was not saved: look for a post made today
+    (Asia/Taipei) whose text starts like today's entry. Returns {"ig": id, "threads": id} for hits."""
+    tz = dt.timezone(dt.timedelta(hours=8))
+    head = entry["text"].split("\n")[0].strip()[:30]
+    found = {}
+
+    def is_today(ts):
+        try:
+            return dt.datetime.strptime(ts, "%Y-%m-%dT%H:%M:%S%z").astimezone(tz).date().isoformat() == today
+        except (TypeError, ValueError):
+            return False
+
+    checks = []
+    if IG_TOKEN:
+        checks.append(("ig", f"{IG}/{IG_USER_ID}/media", IG_TOKEN, "caption"))
+    if TH_TOKEN:
+        checks.append(("threads", f"{TH}/me/threads", TH_TOKEN, "text"))
+    for key, url, tok, field in checks:
+        try:
+            data = call("GET", url, params={"fields": f"id,{field},timestamp", "limit": 10, "access_token": tok})
+        except RuntimeError as e:
+            print(f"{key} duplicate check skipped:", e)
+            continue
+        for m in data.get("data", []):
+            if is_today(m.get("timestamp")) and head and (m.get(field) or "").strip().startswith(head):
+                found[key] = m["id"]
+                print(f"{key}: today's post already exists ({m['id']}), not posting again")
+                break
+    return found
+
+
 WINDOW = 5.2 * 3600  # a run this close to the post time waits for it itself
 
 
@@ -188,6 +220,12 @@ def main():
     if DRY:
         print(json.dumps(entry, ensure_ascii=False, indent=2))
         return
+    if not ("ig" in done and "threads" in done):
+        existing = {k: v for k, v in find_existing(today, entry).items() if k not in done}
+        if existing:
+            done.update(existing)
+            log[today] = done
+            log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
     if IG_TOKEN and ONLY != "threads" and "ig" not in done:
         mid, url = post_instagram(entry)
         done["ig"], done["ig_media_url"] = mid, url
