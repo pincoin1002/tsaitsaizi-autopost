@@ -77,8 +77,12 @@ def post_instagram(entry):
         call("POST", f"{IG}/{mid}/comments", data={"message": CTA, "access_token": IG_TOKEN})
     except RuntimeError as e:
         print("IG comment skipped:", e)
-    info = call("GET", f"{IG}/{mid}", params={"fields": "media_url,permalink", "access_token": IG_TOKEN})
-    print("IG posted:", info.get("permalink"))
+    try:
+        info = call("GET", f"{IG}/{mid}", params={"fields": "media_url,permalink", "access_token": IG_TOKEN})
+    except RuntimeError as e:
+        print("IG link lookup skipped:", e)
+        info = {}
+    print("IG posted:", info.get("permalink") or mid)
     return mid, info.get("media_url")
 
 
@@ -103,8 +107,12 @@ def post_threads(entry, video_url):
                 raise
             print("Retrying without optional params:", e)
     cid = c["id"]
-    wait(lambda: call("GET", f"{TH}/{cid}", params={"fields": "status,error_message", "access_token": TH_TOKEN})["status"],
-         {"FINISHED"}, {"ERROR", "EXPIRED"}, "Threads")
+    def th_status():
+        d = call("GET", f"{TH}/{cid}", params={"fields": "status,error_message", "access_token": TH_TOKEN})
+        if d.get("status") in ("ERROR", "EXPIRED"):
+            print("Threads processing error:", d.get("error_message"))
+        return d.get("status")
+    wait(th_status, {"FINISHED"}, {"ERROR", "EXPIRED"}, "Threads")
     pid = call("POST", f"{TH}/me/threads_publish", data={"creation_id": cid, "access_token": TH_TOKEN})["id"]
     try:
         time.sleep(5)
@@ -114,7 +122,11 @@ def post_threads(entry, video_url):
         call("POST", f"{TH}/me/threads_publish", data={"creation_id": r["id"], "access_token": TH_TOKEN})
     except RuntimeError as e:
         print("Threads reply skipped:", e)
-    link = call("GET", f"{TH}/{pid}", params={"fields": "permalink", "access_token": TH_TOKEN}).get("permalink")
+    try:
+        link = call("GET", f"{TH}/{pid}", params={"fields": "permalink", "access_token": TH_TOKEN}).get("permalink")
+    except RuntimeError as e:
+        print("Threads link lookup skipped:", e)
+        link = pid
     print("Threads posted:", link)
     return pid
 
@@ -135,7 +147,7 @@ def refresh_tokens():
             print(f"{name} token refresh failed:", e)
 
 
-def find_existing(today, entry):
+def find_existing(today, entry, only=None):
     """Guard against double posting when posted.json was not saved: look for a post made today
     (Asia/Taipei) whose text starts like today's entry. Returns {"ig": id, "threads": id} for hits."""
     tz = dt.timezone(dt.timedelta(hours=8))
@@ -154,6 +166,8 @@ def find_existing(today, entry):
     if TH_TOKEN:
         checks.append(("threads", f"{TH}/me/threads", TH_TOKEN, "text"))
     for key, url, tok, field in checks:
+        if only and key != only:
+            continue
         try:
             data = call("GET", url, params={"fields": f"id,{field},timestamp", "limit": 10, "access_token": tok})
         except RuntimeError as e:
@@ -165,6 +179,23 @@ def find_existing(today, entry):
                 print(f"{key}: today's post already exists ({m['id']}), not posting again")
                 break
     return found
+
+
+def with_retries(key, fn, today, entry, tries=3, gap=180):
+    """Meta's APIs fail transiently (500 'unknown error', upload ProcessingFailedError, container ERROR).
+    Retry a few minutes apart inside this run; before each retry, make sure the post didn't go out after all."""
+    for i in range(1, tries + 1):
+        if i > 1:
+            hit = find_existing(today, entry, only=key).get(key)
+            if hit:
+                return hit, None
+        try:
+            return fn()
+        except RuntimeError as e:
+            print(f"{key} attempt {i}/{tries} failed: {e}")
+            if i == tries:
+                raise
+            time.sleep(gap)
 
 
 WINDOW = 5.2 * 3600  # a run this close to the post time waits for it itself
@@ -226,16 +257,29 @@ def main():
             done.update(existing)
             log[today] = done
             log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
+    # Each platform is tried on its own, so an Instagram outage no longer holds back Threads (and vice versa).
+    failed = []
     if IG_TOKEN and ONLY != "threads" and "ig" not in done:
-        mid, url = post_instagram(entry)
-        done["ig"], done["ig_media_url"] = mid, url
-        log[today] = done
-        log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
+        try:
+            mid, url = with_retries("ig", lambda: post_instagram(entry), today, entry)
+            done["ig"] = mid
+            if url:
+                done["ig_media_url"] = url
+            log[today] = done
+            log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
+        except RuntimeError as e:
+            failed.append(f"IG: {e}")
     if TH_TOKEN and ONLY != "ig" and "threads" not in done:
-        done["threads"] = post_threads(entry, MEDIA_BASE + entry["media"])
-        log[today] = done
-        log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
+        try:
+            pid, _ = with_retries("threads", lambda: (post_threads(entry, MEDIA_BASE + entry["media"]), None), today, entry)
+            done["threads"] = pid
+            log[today] = done
+            log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
+        except RuntimeError as e:
+            failed.append(f"Threads: {e}")
     refresh_tokens()
+    if failed:
+        sys.exit("Posting failed after retries:\n" + "\n".join(failed))
 
 
 if __name__ == "__main__":
