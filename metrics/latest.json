@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-14T13:33+08:00",
+ "collected_at": "2026-12-14T14:05+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -9,10 +9,7 @@
   "threads": {
    "followers_count": 0,
    "views": 2,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0
+   "reposts": 0
   }
  },
  "posts": [
@@ -172,6 +169,9 @@
  ],
  "notes": [
   "insights: (#10) Application does not have permission for this action",
+  "threads_insights: An unexpected error has occurred. Please retry your request later.",
+  "threads_insights: An unexpected error has occurred. Please retry your request later.",
+  "threads_insights: An unexpected error has occurred. Please retry your request later.",
   "threads_insights: An unexpected error has occurred. Please retry your request later.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
