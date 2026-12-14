@@ -1,15 +1,18 @@
 {
- "collected_at": "2026-12-14T14:05+08:00",
+ "collected_at": "2026-12-14T14:40+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
    "follows_count": 0,
-   "media_count": 7
+   "media_count": 8
   },
   "threads": {
    "followers_count": 0,
    "views": 2,
-   "reposts": 0
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0
   }
  },
  "posts": [
@@ -25,7 +28,7 @@
     "url": "https://www.instagram.com/reel/DgnECgutJ8C/"
    },
    "threads": {
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -46,7 +49,7 @@
     "url": "https://www.instagram.com/reel/DgpZfUqoK8G/"
    },
    "threads": {
-    "views": 0,
+    "views": 13,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -68,7 +71,7 @@
     "url": "https://www.instagram.com/reel/DgtuV2oB_UF/"
    },
    "threads": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -90,7 +93,7 @@
     "url": "https://www.instagram.com/reel/DgwTIeZBkoB/"
    },
    "threads": {
-    "views": 0,
+    "views": 13,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -112,7 +115,7 @@
     "url": "https://www.instagram.com/reel/DgzrbqUBY8s/"
    },
    "threads": {
-    "views": 0,
+    "views": 17,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -134,7 +137,7 @@
     "url": "https://www.instagram.com/reel/Dg1cuXNAqI2/"
    },
    "threads": {
-    "views": 0,
+    "views": 43,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -156,7 +159,7 @@
     "url": "https://www.instagram.com/reel/Dg41BFPuYRv/"
    },
    "threads": {
-    "views": 0,
+    "views": 2,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -165,14 +168,29 @@
     "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dg41FSYouqX",
     "comments": []
    }
+  },
+  {
+   "date": "2026-12-14",
+   "media": "b2_15_guess_meat.mp4",
+   "hook": "肉攤三題，這次比較難",
+   "time": "12:30",
+   "topic": "猜謎",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/Dg60sqMgdzJ/"
+   }
   }
  ],
  "notes": [
   "insights: (#10) Application does not have permission for this action",
-  "threads_insights: An unexpected error has occurred. Please retry your request later.",
-  "threads_insights: An unexpected error has occurred. Please retry your request later.",
-  "threads_insights: An unexpected error has occurred. Please retry your request later.",
-  "threads_insights: An unexpected error has occurred. Please retry your request later.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -284,11 +302,11 @@
   "slot_avg_threads_views": {
    "20:00": {
     "posts": 4,
-    "avg": 0.0
+    "avg": 9.2
    },
    "12:30": {
     "posts": 3,
-    "avg": 0.0
+    "avg": 19.3
    }
   },
   "repost_enabled": false
