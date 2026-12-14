@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-14T14:40+08:00",
+ "collected_at": "2026-12-14T15:11+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -179,6 +179,16 @@
     "likes": 0,
     "comments": 1,
     "url": "https://www.instagram.com/reel/Dg60sqMgdzJ/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dg64tiVBQ_r",
+    "comments": []
    }
   }
  ],
