@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-15T20:01+08:00",
+ "collected_at": "2026-12-16T01:02+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -8,7 +8,7 @@
   },
   "threads": {
    "followers_count": 0,
-   "views": 0,
+   "views": 8,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -202,7 +202,7 @@
     "url": "https://www.instagram.com/reel/Dg9-m-2v2xW/"
    },
    "threads": {
-    "views": 0,
+    "views": 7,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -289,7 +289,7 @@
    "date": "2026-12-31",
    "followers": 50
   },
-  "need_per_day": 3.1,
+  "need_per_day": 3.3,
   "series_14d": [
    {
     "date": "2026-12-06",
@@ -340,12 +340,17 @@
     "date": "2026-12-15",
     "threads": 0,
     "ig": 0
+   },
+   {
+    "date": "2026-12-16",
+    "threads": 0,
+    "ig": 0
    }
   ],
   "slot_avg_threads_views": {
    "20:00": {
-    "posts": 4,
-    "avg": 9.2
+    "posts": 5,
+    "avg": 8.8
    },
    "12:30": {
     "posts": 4,
