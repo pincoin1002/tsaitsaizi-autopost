@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-16T22:33+08:00",
+ "collected_at": "2026-12-17T08:34+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -76,8 +76,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgtuaLkwfgZ",
-    "comments": []
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgtuaLkwfgZ"
    }
   },
   {
@@ -318,7 +317,7 @@
    "date": "2026-12-31",
    "followers": 50
   },
-  "need_per_day": 3.3,
+  "need_per_day": 3.6,
   "series_14d": [
    {
     "date": "2026-12-06",
@@ -374,6 +373,11 @@
     "date": "2026-12-16",
     "threads": 0,
     "ig": 0
+   },
+   {
+    "date": "2026-12-17",
+    "threads": 0,
+    "ig": 0
    }
   ],
   "slot_avg_threads_views": {
@@ -382,8 +386,8 @@
     "avg": 8.8
    },
    "12:30": {
-    "posts": 4,
-    "avg": 17.5
+    "posts": 5,
+    "avg": 14.2
    }
   },
   "repost_enabled": false
