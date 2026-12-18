@@ -1,0 +1,450 @@
+{
+ "collected_at": "2026-12-19T05:16+08:00",
+ "account": {
+  "ig": {
+   "followers_count": 0,
+   "follows_count": 0,
+   "media_count": 12
+  }
+ },
+ "posts": [
+  {
+   "date": "2026-12-06",
+   "media": "b2_18_overview_grid.mp4",
+   "hook": "叫家人買菜最怕聽到",
+   "time": "20:00",
+   "topic": "LINE貼圖",
+   "ig": {
+    "likes": 1,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DgnECgutJ8C/"
+   },
+   "threads": {
+    "url": null
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "media": "b2_02_chat_scallion.mp4",
+   "hook": "蔥跟韭菜到底誰分得出來",
+   "time": "20:00",
+   "topic": "貼圖",
+   "ig": {
+    "likes": 4,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DgpZfUqoK8G/"
+   },
+   "threads": {
+    "url": null
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "media": "b2_14_guess_veg.mp4",
+   "hook": "三題，全對算你厲害",
+   "time": "12:30",
+   "topic": "猜謎",
+   "ig": {
+    "likes": 3,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DgtuV2oB_UF/"
+   },
+   "threads": {
+    "url": null
+   }
+  },
+  {
+   "date": "2026-12-10",
+   "media": "c2_breakfast.mp4",
+   "hook": "用貼圖開一間早餐店",
+   "time": "12:30",
+   "topic": "美食",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DgwTIeZBkoB/"
+   },
+   "threads": {
+    "url": null
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "media": "b2_01_chat_dinner.mp4",
+   "hook": "「晚餐吃什麼？」",
+   "time": "20:00",
+   "topic": "貼圖",
+   "ig": {
+    "likes": 2,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DgzrbqUBY8s/"
+   },
+   "threads": {
+    "url": null
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "media": "b2_10_set_veg.mp4",
+   "hook": "空心菜、地瓜葉、小白菜、青江菜",
+   "time": "12:30",
+   "topic": "LINE貼圖",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/Dg1cuXNAqI2/"
+   },
+   "threads": {
+    "url": null,
+    "comments": []
+   }
+  },
+  {
+   "date": "2026-12-13",
+   "media": "v2_02_chat_two_endings.mp4",
+   "hook": "叫另一半買豆腐的兩種下場",
+   "time": "20:00",
+   "topic": "貼圖",
+   "ig": {
+    "likes": 2,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/Dg41BFPuYRv/"
+   },
+   "threads": {
+    "url": null,
+    "comments": []
+   }
+  },
+  {
+   "date": "2026-12-14",
+   "media": "b2_15_guess_meat.mp4",
+   "hook": "肉攤三題，這次比較難",
+   "time": "12:30",
+   "topic": "猜謎",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/Dg60sqMgdzJ/"
+   },
+   "threads": {
+    "url": null,
+    "comments": []
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "media": "c3_bento.mp4",
+   "hook": "用貼圖拼一個便當",
+   "time": "20:00",
+   "topic": "美食",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/Dg9-m-2v2xW/"
+   },
+   "threads": {
+    "url": null,
+    "comments": []
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "media": "b2_06_list_stirfry.mp4",
+   "hook": "要煮高麗菜炒五花",
+   "time": "12:30",
+   "topic": "家常菜",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/Dg_v6IRB1MX/"
+   },
+   "threads": {
+    "url": null,
+    "comments": []
+   }
+  },
+  {
+   "date": "2026-12-17",
+   "media": "b2_05_chat_fridge.mp4",
+   "hook": "「冰箱還有什麼？」",
+   "time": "20:00",
+   "topic": "貼圖",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DhDIMutxn52/"
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "media": "v2_01_quiz_tofu_pork_bokchoy.mp4",
+   "hook": "買菜考試，三題",
+   "time": "12:30",
+   "topic": "猜謎",
+   "ig": {
+    "likes": 2,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DhE5fwpTkzE/"
+   }
+  }
+ ],
+ "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "me: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "17875342242647181: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "18150012130579001: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "18140722351736605: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "18656971042005826: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "18132916753854779: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "17876259099644807: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "18182850871451839: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "17921053770665083: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "18192139471423943: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "18190829626421780: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action"
+ ],
+ "growth": {
+  "threads_followers": 0,
+  "ig_followers": 0,
+  "total": 0,
+  "delta_1d": 0,
+  "delta_7d": 0,
+  "next_target": {
+   "date": "2026-12-31",
+   "followers": 50
+  },
+  "need_per_day": 4.2,
+  "series_14d": [
+   {
+    "date": "2026-12-06",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-07",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-08",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-09",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-10",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-11",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-12",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-13",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-14",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-15",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-16",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-17",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-18",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-19",
+    "threads": 0,
+    "ig": 0
+   }
+  ],
+  "slot_avg_threads_views": {},
+  "repost_enabled": false
+ }
+}

@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-18T23:45+08:00",
+ "collected_at": "2026-12-19T05:16+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -80,8 +80,7 @@
     "url": "https://www.instagram.com/reel/DgzrbqUBY8s/"
    },
    "threads": {
-    "url": null,
-    "comments": []
+    "url": null
    }
   },
   {
@@ -267,7 +266,6 @@
   "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "18132916753854779: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -373,7 +371,7 @@
    "date": "2026-12-31",
    "followers": 50
   },
-  "need_per_day": 3.8,
+  "need_per_day": 4.2,
   "series_14d": [
    {
     "date": "2026-12-06",
@@ -437,6 +435,11 @@
    },
    {
     "date": "2026-12-18",
+    "threads": 0,
+    "ig": 0
+   },
+   {
+    "date": "2026-12-19",
     "threads": 0,
     "ig": 0
    }
