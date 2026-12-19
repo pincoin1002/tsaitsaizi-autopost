@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-19T14:48+08:00",
+ "collected_at": "2026-12-19T20:06+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
    "follows_count": 0,
-   "media_count": 12
+   "media_count": 13
   }
  },
  "posts": [
@@ -186,6 +186,18 @@
     "comments": 1,
     "url": "https://www.instagram.com/reel/DhE5fwpTkzE/"
    }
+  },
+  {
+   "date": "2026-12-19",
+   "media": "b2_11_set_meat.mp4",
+   "hook": "光是豆腐就有 7 種",
+   "time": "20:00",
+   "topic": "LINE貼圖",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DhIRylDBtXn/"
+   }
   }
  ],
  "notes": [
@@ -346,6 +358,13 @@
   "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "18190829626421780: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
