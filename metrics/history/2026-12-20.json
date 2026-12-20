@@ -1,10 +1,18 @@
 {
- "collected_at": "2026-12-20T15:42+08:00",
+ "collected_at": "2026-12-20T16:14+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
    "follows_count": 0,
    "media_count": 14
+  },
+  "threads": {
+   "followers_count": 0,
+   "views": 0,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0
   }
  },
  "posts": [
@@ -20,7 +28,13 @@
     "url": "https://www.instagram.com/reel/DgnECgutJ8C/"
    },
    "threads": {
-    "url": null
+    "views": 7,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgnKMXUhS9t"
    }
   },
   {
@@ -35,7 +49,13 @@
     "url": "https://www.instagram.com/reel/DgpZfUqoK8G/"
    },
    "threads": {
-    "url": null
+    "views": 13,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgpZjQ-SetK"
    }
   },
   {
@@ -50,7 +70,13 @@
     "url": "https://www.instagram.com/reel/DgtuV2oB_UF/"
    },
    "threads": {
-    "url": null
+    "views": 2,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgtuaLkwfgZ"
    }
   },
   {
@@ -65,7 +91,13 @@
     "url": "https://www.instagram.com/reel/DgwTIeZBkoB/"
    },
    "threads": {
-    "url": null
+    "views": 13,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DgwTNWAla2W"
    }
   },
   {
@@ -80,7 +112,13 @@
     "url": "https://www.instagram.com/reel/DgzrbqUBY8s/"
    },
    "threads": {
-    "url": null
+    "views": 17,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dgzrft1OntY"
    }
   },
   {
@@ -95,7 +133,13 @@
     "url": "https://www.instagram.com/reel/Dg1cuXNAqI2/"
    },
    "threads": {
-    "url": null
+    "views": 44,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dg1cyz8tAYH"
    }
   },
   {
@@ -110,7 +154,13 @@
     "url": "https://www.instagram.com/reel/Dg41BFPuYRv/"
    },
    "threads": {
-    "url": null,
+    "views": 2,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dg41FSYouqX",
     "comments": []
    }
   },
@@ -126,7 +176,13 @@
     "url": "https://www.instagram.com/reel/Dg60sqMgdzJ/"
    },
    "threads": {
-    "url": null,
+    "views": 11,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dg64tiVBQ_r",
     "comments": []
    }
   },
@@ -142,7 +198,13 @@
     "url": "https://www.instagram.com/reel/Dg9-m-2v2xW/"
    },
    "threads": {
-    "url": null,
+    "views": 7,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dg9-tY6hLch",
     "comments": []
    }
   },
@@ -158,7 +220,13 @@
     "url": "https://www.instagram.com/reel/Dg_v6IRB1MX/"
    },
    "threads": {
-    "url": null,
+    "views": 1,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dg_v-qawhG4",
     "comments": []
    }
   },
@@ -208,12 +276,21 @@
     "likes": 2,
     "comments": 1,
     "url": "https://www.instagram.com/reel/DhKDFhfgvLO/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhKcqKfKj9W",
+    "comments": []
    }
   }
  ],
  "notes": [
   "insights: (#10) Application does not have permission for this action",
-  "me: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -221,14 +298,6 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "17875342242647181: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -236,14 +305,6 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "18150012130579001: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -251,14 +312,6 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "18140722351736605: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -266,14 +319,6 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "18656971042005826: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -281,14 +326,6 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "18132916753854779: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -296,14 +333,6 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "17876259099644807: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -311,15 +340,6 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "18182850871451839: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -327,15 +347,6 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "17921053770665083: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -343,15 +354,6 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "18192139471423943: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -359,15 +361,6 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "insights: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "18190829626421780: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
-  "replies: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -480,7 +473,16 @@
     "ig": 0
    }
   ],
-  "slot_avg_threads_views": {},
+  "slot_avg_threads_views": {
+   "20:00": {
+    "posts": 5,
+    "avg": 9.2
+   },
+   "12:30": {
+    "posts": 5,
+    "avg": 14.2
+   }
+  },
   "repost_enabled": false
  }
 }
