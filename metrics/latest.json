@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T16:26+08:00",
+ "collected_at": "2026-12-20T17:41+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -8,7 +8,7 @@
   },
   "threads": {
    "followers_count": 0,
-   "views": 0,
+   "views": 16,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -242,7 +242,7 @@
     "url": "https://www.instagram.com/reel/DhDIMutxn52/"
    },
    "threads": {
-    "views": 0,
+    "views": 8,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -262,6 +262,16 @@
     "likes": 2,
     "comments": 1,
     "url": "https://www.instagram.com/reel/DhE5fwpTkzE/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhKmo-NMDYs",
+    "comments": []
    }
   },
   {
@@ -288,7 +298,7 @@
     "url": "https://www.instagram.com/reel/DhKDFhfgvLO/"
    },
    "threads": {
-    "views": 0,
+    "views": 8,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -486,11 +496,11 @@
   "slot_avg_threads_views": {
    "20:00": {
     "posts": 6,
-    "avg": 7.7
+    "avg": 9.0
    },
    "12:30": {
-    "posts": 5,
-    "avg": 14.2
+    "posts": 6,
+    "avg": 11.8
    }
   },
   "repost_enabled": false
