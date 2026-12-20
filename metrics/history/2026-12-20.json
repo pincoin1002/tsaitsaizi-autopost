@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-20T16:20+08:00",
+ "collected_at": "2026-12-20T16:26+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -240,6 +240,16 @@
     "likes": 0,
     "comments": 1,
     "url": "https://www.instagram.com/reel/DhDIMutxn52/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhKeCfzuDL2",
+    "comments": []
    }
   },
   {
@@ -475,8 +485,8 @@
   ],
   "slot_avg_threads_views": {
    "20:00": {
-    "posts": 5,
-    "avg": 9.2
+    "posts": 6,
+    "avg": 7.7
    },
    "12:30": {
     "posts": 5,
