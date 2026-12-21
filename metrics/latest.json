@@ -1,14 +1,14 @@
 {
- "collected_at": "2026-12-21T14:48+08:00",
+ "collected_at": "2026-12-21T20:01+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
    "follows_count": 0,
-   "media_count": 14
+   "media_count": 15
   },
   "threads": {
    "followers_count": 0,
-   "views": 50,
+   "views": 0,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -316,9 +316,38 @@
     "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhKcqKfKj9W",
     "comments": []
    }
+  },
+  {
+   "date": "2026-12-21",
+   "media": "b2_03_chat_fruit.mp4",
+   "hook": "「好想吃水果」",
+   "time": "20:00",
+   "topic": "貼圖",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DhNbYbVyHuT/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhNbdHtqIVu",
+    "comments": []
+   }
   }
  ],
  "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
