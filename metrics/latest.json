@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-21T10:42+08:00",
+ "collected_at": "2026-12-21T13:14+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
@@ -8,7 +8,7 @@
   },
   "threads": {
    "followers_count": 0,
-   "views": 49,
+   "views": 50,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -263,7 +263,7 @@
     "url": "https://www.instagram.com/reel/DhE5fwpTkzE/"
    },
    "threads": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -509,7 +509,7 @@
    },
    "12:30": {
     "posts": 7,
-    "avg": 12.6
+    "avg": 12.7
    }
   },
   "repost_enabled": false
