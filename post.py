@@ -1,7 +1,9 @@
 """Daily auto-poster for @tsaitsaizi.tw (Instagram Reels + Threads).
 
 Flow per run:
-  1. Pick today's entry (Asia/Taipei) from schedule.json, skip if already in posted.json.
+  1. Pick today's entries (Asia/Taipei) from schedule.json; post the earliest one not yet in posted.json
+     (an entry with "slot" is an extra post that day, logged as "date#slot"; entries with {{placeholders}} are skipped;
+     when several ready entries share a slot that day, the first one listed is used).
   2. Instagram: resumable upload of the local mp4 -> wait FINISHED -> publish -> first comment (CTA).
   3. Threads: video_url from this public repo -> wait -> publish -> reply (CTA).
      Without IG_TOKEN, the Threads post is also cross-shared to the linked IG account as a Story.
@@ -24,6 +26,16 @@ TH = "https://graph.threads.net/v1.0"
 TOPIC = "#買菜好方便"
 MEDIA_BASE = os.environ.get("MEDIA_BASE", "https://raw.githubusercontent.com/pincoin1002/tsaitsaizi-autopost/main/media/")
 CTA = "這套貼圖是我做的，LINE 貼圖小舖搜尋「買菜好方便」，4 套連結都在主頁 🛒"
+
+
+def entry_key(e):
+    """posted.json key: the date for the day's main post, "date#slot" for an extra post that day (e.g. slot "cny")."""
+    return e["date"] + (f"#{e['slot']}" if e.get("slot") else "")
+
+
+def ready(e):
+    """An entry whose text or comment still holds a {{placeholder}} (e.g. a store link not filled in yet) is skipped."""
+    return "{{" not in e.get("text", "") + e.get("cta", "")
 
 IG_TOKEN = os.environ.get("IG_TOKEN", "").strip()
 # Instagram-Login tokens (IGAA...) use graph.instagram.com; Facebook/system-user tokens use graph.facebook.com
@@ -74,7 +86,7 @@ def post_instagram(entry):
          {"FINISHED"}, {"ERROR", "EXPIRED"}, "IG")
     mid = call("POST", f"{IG}/{uid}/media_publish", data={"creation_id": cid, "access_token": IG_TOKEN})["id"]
     try:
-        call("POST", f"{IG}/{mid}/comments", data={"message": CTA, "access_token": IG_TOKEN})
+        call("POST", f"{IG}/{mid}/comments", data={"message": entry.get("cta", CTA), "access_token": IG_TOKEN})
     except RuntimeError as e:
         print("IG comment skipped:", e)
     try:
@@ -117,7 +129,7 @@ def post_threads(entry, video_url):
     try:
         time.sleep(5)
         r = call("POST", f"{TH}/me/threads", data={
-            "media_type": "TEXT", "text": CTA, "reply_to_id": pid, "access_token": TH_TOKEN})
+            "media_type": "TEXT", "text": entry.get("cta", CTA), "reply_to_id": pid, "access_token": TH_TOKEN})
         time.sleep(5)
         call("POST", f"{TH}/me/threads_publish", data={"creation_id": r["id"], "access_token": TH_TOKEN})
     except RuntimeError as e:
@@ -213,14 +225,27 @@ def main():
     sched = json.loads((ROOT / "schedule.json").read_text())
     log_path = ROOT / "posted.json"
     log = json.loads(log_path.read_text()) if log_path.exists() else {}
-    entry = next((e for e in sched if e["date"] == today), None)
-    if not entry:
+    todays, seen = [], set()
+    for e in sched:  # per slot, the first ready entry listed for today wins (e.g. a CNY post before its stand-in)
+        if e["date"] == today and ready(e) and entry_key(e) not in seen:
+            seen.add(entry_key(e))
+            todays.append(e)
+    todays.sort(key=lambda e: e.get("time", "20:00"))
+    if not todays:
         print(f"No post scheduled for {today}")
         refresh_tokens()
         if os.environ.get("CHAIN") == "1":
             nap(3600)
         return
-    done = log.get(today, {})
+
+    def is_done(e):
+        d = log.get(entry_key(e), {})
+        return ("ig" in d or not IG_TOKEN) and ("threads" in d or not TH_TOKEN)
+
+    # Up to one post per slot each day: take the earliest one that hasn't gone out yet.
+    entry = next((e for e in todays if not is_done(e)), todays[-1])
+    key = entry_key(entry)
+    done = log.get(key, {})
     print(f"{today}: {entry['media']}")
     tz = dt.timezone(dt.timedelta(hours=8))
     hh, mm = map(int, entry.get("time", "20:00").split(":"))
@@ -231,7 +256,7 @@ def main():
         # A run that is too early naps (max 5 h) and lets its successor do the timed wait.
         if ("ig" in done or not IG_TOKEN) and ("threads" in done or not TH_TOKEN):
             print("Already posted today")
-            nxt = next((e for e in sched if e["date"] > today), None)
+            nxt = min((e for e in sched if e["date"] > today and ready(e)), key=lambda e: (e["date"], e.get("time", "20:00")), default=None)
             if nxt:
                 h2, m2 = map(int, nxt.get("time", "20:00").split(":"))
                 t2 = dt.datetime.combine(dt.date.fromisoformat(nxt["date"]), dt.time(h2, m2), tz)
@@ -247,7 +272,7 @@ def main():
             time.sleep(wait)
             subprocess.run(["git", "pull", "--rebase", "-q"], cwd=ROOT)
             log = json.loads(log_path.read_text()) if log_path.exists() else {}
-            done = log.get(today, {})
+            done = log.get(key, {})
     if DRY:
         print(json.dumps(entry, ensure_ascii=False, indent=2))
         return
@@ -255,7 +280,7 @@ def main():
         existing = {k: v for k, v in find_existing(today, entry).items() if k not in done}
         if existing:
             done.update(existing)
-            log[today] = done
+            log[key] = done
             log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
     # Each platform is tried on its own, so an Instagram outage no longer holds back Threads (and vice versa).
     failed = []
@@ -265,7 +290,7 @@ def main():
             done["ig"] = mid
             if url:
                 done["ig_media_url"] = url
-            log[today] = done
+            log[key] = done
             log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
         except RuntimeError as e:
             failed.append(f"IG: {e}")
@@ -273,7 +298,7 @@ def main():
         try:
             pid, _ = with_retries("threads", lambda: (post_threads(entry, MEDIA_BASE + entry["media"]), None), today, entry)
             done["threads"] = pid
-            log[today] = done
+            log[key] = done
             log_path.write_text(json.dumps(log, ensure_ascii=False, indent=2))
         except RuntimeError as e:
             failed.append(f"Threads: {e}")

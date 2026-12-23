@@ -36,7 +36,7 @@ def main():
     if len(rows) < 8:
         return
     med = statistics.median(r["threads"]["views"] for r in rows[-14:])
-    sched = {e["date"]: e for e in json.loads((ROOT / "schedule.json").read_text())}
+    sched = {e["date"]: e for e in json.loads((ROOT / "schedule.json").read_text()) if not e.get("slot")}  # extra-slot posts are never reposted
     for r in rows[-3:]:
         e, done = sched.get(r["date"]), log.get(r["date"], {})
         if not e or done.get("reposted_at") or not done.get("threads"):

@@ -96,7 +96,7 @@ def growth(report, hist_dir, now):
 
 def main():
     now = dt.datetime.now(dt.timezone(dt.timedelta(hours=8)))
-    sched = {e["date"]: e for e in json.loads((ROOT / "schedule.json").read_text())}
+    sched = {e["date"] + (f"#{e['slot']}" if e.get("slot") else ""): e for e in json.loads((ROOT / "schedule.json").read_text())}
     posted = json.loads((ROOT / "posted.json").read_text()) if (ROOT / "posted.json").exists() else {}
     report = {"collected_at": now.isoformat(timespec="minutes"), "account": {}, "posts": [], "notes": NOTES}
 
