@@ -1,14 +1,14 @@
 {
- "collected_at": "2026-12-23T14:48+08:00",
+ "collected_at": "2026-12-23T20:01+08:00",
  "account": {
   "ig": {
    "followers_count": 0,
    "follows_count": 0,
-   "media_count": 16
+   "media_count": 17
   },
   "threads": {
    "followers_count": 0,
-   "views": 2,
+   "views": 0,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -358,9 +358,38 @@
     "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhPMv6ihVvZ",
     "comments": []
    }
+  },
+  {
+   "date": "2026-12-23",
+   "media": "x_1223_tongho_vs_lettuce.mp4",
+   "hook": "茼蒿跟萵苣，你分得出來嗎",
+   "time": "20:00",
+   "topic": "茼蒿",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DhSk-GGNpDu/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhSlCv0OEVg",
+    "comments": []
+   }
   }
  ],
  "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
