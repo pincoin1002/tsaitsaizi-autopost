@@ -1,15 +1,15 @@
 {
- "collected_at": "2026-12-24T01:03+08:00",
+ "collected_at": "2026-12-24T06:05+08:00",
  "account": {
   "ig": {
-   "followers_count": 0,
+   "followers_count": 1,
    "follows_count": 0,
    "media_count": 17
   },
   "threads": {
    "followers_count": 0,
-   "views": 12,
-   "likes": 0,
+   "views": 250,
+   "likes": 1,
    "replies": 0,
    "reposts": 0,
    "quotes": 0
@@ -348,7 +348,7 @@
     "url": "https://www.instagram.com/reel/DhPMrWItsRb/"
    },
    "threads": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -370,7 +370,7 @@
     "url": "https://www.instagram.com/reel/DhSk-GGNpDu/"
    },
    "threads": {
-    "views": 12,
+    "views": 13,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -505,15 +505,15 @@
  ],
  "growth": {
   "threads_followers": 0,
-  "ig_followers": 0,
-  "total": 0,
-  "delta_1d": 0,
-  "delta_7d": 0,
+  "ig_followers": 1,
+  "total": 1,
+  "delta_1d": 1,
+  "delta_7d": 1,
   "next_target": {
    "date": "2026-12-31",
    "followers": 50
   },
-  "need_per_day": 7.1,
+  "need_per_day": 7.0,
   "series_14d": [
    {
     "date": "2026-12-11",
@@ -583,17 +583,17 @@
    {
     "date": "2026-12-24",
     "threads": 0,
-    "ig": 0
+    "ig": 1
    }
   ],
   "slot_avg_threads_views": {
    "20:00": {
     "posts": 9,
-    "avg": 10.6
+    "avg": 10.7
    },
    "12:30": {
     "posts": 8,
-    "avg": 11.6
+    "avg": 11.8
    }
   },
   "repost_enabled": false
