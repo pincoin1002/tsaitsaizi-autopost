@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-24T12:31+08:00",
+ "collected_at": "2026-12-24T13:51+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
@@ -8,9 +8,9 @@
   },
   "threads": {
    "followers_count": 0,
-   "views": 1570,
-   "likes": 2,
-   "replies": 3,
+   "views": 1803,
+   "likes": 3,
+   "replies": 4,
    "reposts": 0,
    "quotes": 0
   }
@@ -387,12 +387,12 @@
    "time": "12:30",
    "topic": "猜謎",
    "ig": {
-    "likes": 0,
+    "likes": 1,
     "comments": 1,
     "url": "https://www.instagram.com/reel/DhUWRBvAORY/"
    },
    "threads": {
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
