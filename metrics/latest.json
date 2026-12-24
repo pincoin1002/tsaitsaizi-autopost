@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-24T07:18+08:00",
+ "collected_at": "2026-12-24T11:43+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
@@ -8,9 +8,9 @@
   },
   "threads": {
    "followers_count": 0,
-   "views": 409,
-   "likes": 1,
-   "replies": 0,
+   "views": 1422,
+   "likes": 2,
+   "replies": 3,
    "reposts": 0,
    "quotes": 0
   }
@@ -282,7 +282,7 @@
     "url": "https://www.instagram.com/reel/DhIRylDBtXn/"
    },
    "threads": {
-    "views": 22,
+    "views": 23,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -326,7 +326,7 @@
     "url": "https://www.instagram.com/reel/DhNbYbVyHuT/"
    },
    "threads": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -348,7 +348,7 @@
     "url": "https://www.instagram.com/reel/DhPMrWItsRb/"
    },
    "threads": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -370,7 +370,7 @@
     "url": "https://www.instagram.com/reel/DhSk-GGNpDu/"
    },
    "threads": {
-    "views": 13,
+    "views": 16,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -589,11 +589,11 @@
   "slot_avg_threads_views": {
    "20:00": {
     "posts": 9,
-    "avg": 10.7
+    "avg": 11.2
    },
    "12:30": {
     "posts": 8,
-    "avg": 11.8
+    "avg": 11.9
    }
   },
   "repost_enabled": false
