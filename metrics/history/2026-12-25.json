@@ -1,16 +1,16 @@
 {
- "collected_at": "2026-12-25T14:48+08:00",
+ "collected_at": "2026-12-25T20:01+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
    "follows_count": 0,
-   "media_count": 20
+   "media_count": 21
   },
   "threads": {
    "followers_count": 0,
-   "views": 2138,
-   "likes": 5,
-   "replies": 4,
+   "views": 89,
+   "likes": 0,
+   "replies": 0,
    "reposts": 0,
    "quotes": 0
   }
@@ -424,6 +424,28 @@
    }
   },
   {
+   "date": "2026-12-25",
+   "media": "c5_fruit.mp4",
+   "hook": "聖誕節，用貼圖切一盤水果",
+   "time": "20:00",
+   "topic": "美食",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DhXujwshzHO/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhXuo24Tm42",
+    "comments": []
+   }
+  },
+  {
    "date": "2026-12-25#extra",
    "media": "sale_38933247.mp4",
    "hook": "刺青師專用貼圖",
@@ -435,7 +457,7 @@
     "url": "https://www.instagram.com/reel/DhW7EGGPam1/"
    },
    "threads": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -447,6 +469,13 @@
   }
  ],
  "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
