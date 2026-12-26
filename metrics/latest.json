@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-26T20:01+08:00",
+ "collected_at": "2026-12-27T01:02+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
@@ -8,7 +8,7 @@
   },
   "threads": {
    "followers_count": 0,
-   "views": 11,
+   "views": 37,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -286,8 +286,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhKt2UbAf2J",
-    "comments": []
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhKt2UbAf2J"
    }
   },
   {
@@ -390,7 +389,7 @@
     "url": "https://www.instagram.com/reel/DhUWRBvAORY/"
    },
    "threads": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -412,7 +411,7 @@
     "url": "https://www.instagram.com/reel/DhVJw2QPhj1/"
    },
    "threads": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -434,7 +433,7 @@
     "url": "https://www.instagram.com/reel/DhXujwshzHO/"
    },
    "threads": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -456,7 +455,7 @@
     "url": "https://www.instagram.com/reel/DhW7EGGPam1/"
    },
    "threads": {
-    "views": 3,
+    "views": 4,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -478,7 +477,7 @@
     "url": "https://www.instagram.com/reel/DhZf26Yzwuf/"
    },
    "threads": {
-    "views": 12,
+    "views": 13,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -500,7 +499,7 @@
     "url": "https://www.instagram.com/reel/DhaTWoQAt2w/"
    },
    "threads": {
-    "views": 0,
+    "views": 6,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -685,13 +684,8 @@
    "date": "2026-12-31",
    "followers": 50
   },
-  "need_per_day": 9.8,
+  "need_per_day": 12.2,
   "series_14d": [
-   {
-    "date": "2026-12-13",
-    "threads": 0,
-    "ig": 0
-   },
    {
     "date": "2026-12-14",
     "threads": 0,
@@ -756,16 +750,21 @@
     "date": "2026-12-26",
     "threads": 0,
     "ig": 1
+   },
+   {
+    "date": "2026-12-27",
+    "threads": 0,
+    "ig": 1
    }
   ],
   "slot_avg_threads_views": {
    "20:00": {
-    "posts": 11,
-    "avg": 10.5
+    "posts": 12,
+    "avg": 10.3
    },
    "12:30": {
-    "posts": 10,
-    "avg": 10.7
+    "posts": 11,
+    "avg": 11.1
    }
   },
   "repost_enabled": false
