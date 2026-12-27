@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-27T20:03+08:00",
+ "collected_at": "2026-12-28T01:05+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
@@ -7,8 +7,8 @@
    "media_count": 25
   },
   "threads": {
-   "followers_count": 0,
-   "views": 12,
+   "followers_count": 1,
+   "views": 30,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -307,8 +307,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhKcqKfKj9W",
-    "comments": []
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhKcqKfKj9W"
    }
   },
   {
@@ -521,7 +520,7 @@
     "url": "https://www.instagram.com/reel/Dhc4Jpnitfg/"
    },
    "threads": {
-    "views": 0,
+    "views": 12,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -741,22 +740,17 @@
   "insights: (#10) Application does not have permission for this action"
  ],
  "growth": {
-  "threads_followers": 0,
+  "threads_followers": 1,
   "ig_followers": 1,
-  "total": 1,
-  "delta_1d": 0,
-  "delta_7d": 1,
+  "total": 2,
+  "delta_1d": 1,
+  "delta_7d": 2,
   "next_target": {
    "date": "2026-12-31",
    "followers": 50
   },
-  "need_per_day": 12.2,
+  "need_per_day": 16.0,
   "series_14d": [
-   {
-    "date": "2026-12-14",
-    "threads": 0,
-    "ig": 0
-   },
    {
     "date": "2026-12-15",
     "threads": 0,
@@ -821,16 +815,21 @@
     "date": "2026-12-27",
     "threads": 0,
     "ig": 1
+   },
+   {
+    "date": "2026-12-28",
+    "threads": 1,
+    "ig": 1
    }
   ],
   "slot_avg_threads_views": {
    "20:00": {
-    "posts": 12,
-    "avg": 10.3
+    "posts": 13,
+    "avg": 10.5
    },
    "12:30": {
-    "posts": 11,
-    "avg": 11.6
+    "posts": 12,
+    "avg": 10.9
    }
   },
   "repost_enabled": false
