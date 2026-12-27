@@ -1,14 +1,14 @@
 {
- "collected_at": "2026-12-27T10:52+08:00",
+ "collected_at": "2026-12-27T12:31+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
    "follows_count": 0,
-   "media_count": 23
+   "media_count": 24
   },
   "threads": {
    "followers_count": 0,
-   "views": 45,
+   "views": 49,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -477,7 +477,7 @@
     "url": "https://www.instagram.com/reel/DhZf26Yzwuf/"
    },
    "threads": {
-    "views": 13,
+    "views": 15,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -508,9 +508,46 @@
     "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhaTbLtifp8",
     "comments": []
    }
+  },
+  {
+   "date": "2026-12-27#extra",
+   "media": "sale_38933273.mp4",
+   "hook": "站櫃的人專用貼圖",
+   "time": "12:30",
+   "topic": "LINE貼圖",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DhcEpx_ofwA/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 2,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhcEuMrBCUr",
+    "comments": [
+     {
+      "id": "18019046657763456",
+      "permalink": "https://www.threads.com/@momolee896868/post/DhcE8rKGjvn",
+      "text": "針對站櫃做一整組很有意思耶！比起通用問候，「這色適合你」這種只有特定工作才會用的台詞反而更有記憶點。",
+      "timestamp": "2026-12-27T04:32:40+0000",
+      "username": "momolee896868"
+     }
+    ]
+   }
   }
  ],
  "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -764,7 +801,7 @@
    },
    "12:30": {
     "posts": 11,
-    "avg": 11.1
+    "avg": 11.3
    }
   },
   "repost_enabled": false
