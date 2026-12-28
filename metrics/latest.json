@@ -1,16 +1,16 @@
 {
- "collected_at": "2026-12-28T14:48+08:00",
+ "collected_at": "2026-12-28T20:01+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
    "follows_count": 0,
-   "media_count": 26
+   "media_count": 27
   },
   "threads": {
    "followers_count": 1,
-   "views": 47,
+   "views": 4,
    "likes": 0,
-   "replies": 1,
+   "replies": 0,
    "reposts": 0,
    "quotes": 0
   }
@@ -572,7 +572,7 @@
     "url": "https://www.instagram.com/reel/DhepcgtBwob/"
    },
    "threads": {
-    "views": 9,
+    "views": 13,
     "likes": 0,
     "replies": 2,
     "reposts": 0,
@@ -589,9 +589,38 @@
      }
     ]
    }
+  },
+  {
+   "date": "2026-12-28#extra",
+   "media": "sale_38933281.mp4",
+   "hook": "做清潔的人專用貼圖",
+   "time": "20:00",
+   "topic": "LINE貼圖",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/Dhfc8gLKBlX/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhfdBIcwyow",
+    "comments": []
+   }
   }
  ],
  "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
