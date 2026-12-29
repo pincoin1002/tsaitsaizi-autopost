@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-29T20:01+08:00",
+ "collected_at": "2026-12-30T01:03+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
@@ -8,7 +8,7 @@
   },
   "threads": {
    "followers_count": 2,
-   "views": 7,
+   "views": 40,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -349,8 +349,7 @@
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
-    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhPMv6ihVvZ",
-    "comments": []
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhPMv6ihVvZ"
    }
   },
   {
@@ -571,7 +570,7 @@
     "url": "https://www.instagram.com/reel/DhepcgtBwob/"
    },
    "threads": {
-    "views": 13,
+    "views": 14,
     "likes": 0,
     "replies": 2,
     "reposts": 0,
@@ -601,7 +600,7 @@
     "url": "https://www.instagram.com/reel/Dhfc8gLKBlX/"
    },
    "threads": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -623,7 +622,7 @@
     "url": "https://www.instagram.com/reel/DhiBvR5q7dy/"
    },
    "threads": {
-    "views": 0,
+    "views": 22,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -645,7 +644,7 @@
     "url": "https://www.instagram.com/reel/DhhOPfsT9GP/"
    },
    "threads": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -866,19 +865,14 @@
   "threads_followers": 2,
   "ig_followers": 1,
   "total": 3,
-  "delta_1d": 1,
+  "delta_1d": 0,
   "delta_7d": 3,
   "next_target": {
    "date": "2026-12-31",
    "followers": 50
   },
-  "need_per_day": 23.5,
+  "need_per_day": 47.0,
   "series_14d": [
-   {
-    "date": "2026-12-16",
-    "threads": 0,
-    "ig": 0
-   },
    {
     "date": "2026-12-17",
     "threads": 0,
@@ -943,16 +937,21 @@
     "date": "2026-12-29",
     "threads": 2,
     "ig": 1
+   },
+   {
+    "date": "2026-12-30",
+    "threads": 2,
+    "ig": 1
    }
   ],
   "slot_avg_threads_views": {
    "20:00": {
-    "posts": 14,
-    "avg": 9.9
+    "posts": 15,
+    "avg": 10.8
    },
    "12:30": {
-    "posts": 13,
-    "avg": 11.1
+    "posts": 14,
+    "avg": 10.5
    }
   },
   "repost_enabled": false
