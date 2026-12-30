@@ -1,14 +1,14 @@
 {
- "collected_at": "2026-12-30T14:48+08:00",
+ "collected_at": "2026-12-30T20:01+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
    "follows_count": 0,
-   "media_count": 30
+   "media_count": 31
   },
   "threads": {
    "followers_count": 2,
-   "views": 54,
+   "views": 6,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -666,7 +666,7 @@
     "url": "https://www.instagram.com/reel/DhjzCRDJlgc/"
    },
    "threads": {
-    "views": 8,
+    "views": 14,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -675,9 +675,38 @@
     "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhjzHUVqFbN",
     "comments": []
    }
+  },
+  {
+   "date": "2026-12-30#extra",
+   "media": "sale_38933256.mp4",
+   "hook": "在車站上班的人專用貼圖",
+   "time": "20:00",
+   "topic": "LINE貼圖",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DhkmiPJMcM3/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dhkmm-sBalR",
+    "comments": []
+   }
   }
  ],
  "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
