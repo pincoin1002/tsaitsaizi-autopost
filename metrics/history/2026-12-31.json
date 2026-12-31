@@ -1,5 +1,5 @@
 {
- "collected_at": "2026-12-31T12:31+08:00",
+ "collected_at": "2026-12-31T13:59+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
@@ -8,9 +8,9 @@
   },
   "threads": {
    "followers_count": 2,
-   "views": 18,
+   "views": 38,
    "likes": 0,
-   "replies": 0,
+   "replies": 1,
    "reposts": 0,
    "quotes": 0
   }
@@ -665,7 +665,7 @@
     "url": "https://www.instagram.com/reel/DhjzCRDJlgc/"
    },
    "threads": {
-    "views": 18,
+    "views": 19,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -709,14 +709,22 @@
     "url": "https://www.instagram.com/reel/DhmX1VdKXIf/"
    },
    "threads": {
-    "views": 0,
+    "views": 16,
     "likes": 0,
-    "replies": 1,
+    "replies": 2,
     "reposts": 0,
     "quotes": 0,
     "shares": 0,
     "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhmX6I0O6_h",
-    "comments": []
+    "comments": [
+     {
+      "id": "18110372615344113",
+      "permalink": "https://www.threads.com/@momolee896868/post/DhmYPeBmcJr",
+      "text": "把「再小一點」這種刺青現場常用語畫成倉鼠貼圖，好有職業特色！這個題材很有趣欸。",
+      "timestamp": "2026-12-31T04:33:40+0000",
+      "username": "momolee896868"
+     }
+    ]
    }
   }
  ],
@@ -1037,7 +1045,7 @@
    },
    "12:30": {
     "posts": 15,
-    "avg": 11.0
+    "avg": 11.1
    }
   },
   "repost_enabled": false
