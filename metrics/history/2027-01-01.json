@@ -1,14 +1,14 @@
 {
- "collected_at": "2027-01-01T14:48+08:00",
+ "collected_at": "2027-01-01T20:01+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
    "follows_count": 0,
-   "media_count": 34
+   "media_count": 35
   },
   "threads": {
-   "followers_count": 2,
-   "views": 14,
+   "followers_count": 3,
+   "views": 3,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -748,6 +748,28 @@
    }
   },
   {
+   "date": "2027-01-01",
+   "media": "b2_20_overview_zoom160.mp4",
+   "hook": "新年快樂 🎉",
+   "time": "20:00",
+   "topic": "AI",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DhpwH8Ey7-c/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhpwMprp0g8",
+    "comments": []
+   }
+  },
+  {
    "date": "2027-01-01#extra",
    "media": "sale_38933263.mp4",
    "hook": "按摩師傅專用貼圖",
@@ -1009,19 +1031,26 @@
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action"
  ],
  "growth": {
-  "threads_followers": 2,
+  "threads_followers": 3,
   "ig_followers": 1,
-  "total": 3,
-  "delta_1d": 0,
-  "delta_7d": 2,
+  "total": 4,
+  "delta_1d": 1,
+  "delta_7d": 3,
   "next_target": {
    "date": "2027-01-31",
    "followers": 200
   },
-  "need_per_day": 6.6,
+  "need_per_day": 6.5,
   "series_14d": [
    {
     "date": "2026-12-19",
@@ -1090,7 +1119,7 @@
    },
    {
     "date": "2027-01-01",
-    "threads": 2,
+    "threads": 3,
     "ig": 1
    }
   ],
