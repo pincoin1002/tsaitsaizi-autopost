@@ -1,14 +1,14 @@
 {
- "collected_at": "2027-01-02T14:48+08:00",
+ "collected_at": "2027-01-02T20:01+08:00",
  "account": {
   "ig": {
    "followers_count": 1,
    "follows_count": 0,
-   "media_count": 36
+   "media_count": 37
   },
   "threads": {
    "followers_count": 3,
-   "views": 20,
+   "views": 8,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -154,7 +154,7 @@
     "url": "https://www.instagram.com/reel/Dg41BFPuYRv/"
    },
    "threads": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -364,7 +364,7 @@
     "url": "https://www.instagram.com/reel/DhSk-GGNpDu/"
    },
    "threads": {
-    "views": 18,
+    "views": 19,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -801,7 +801,7 @@
     "url": "https://www.instagram.com/reel/Dhrha4Yx-T6/"
    },
    "threads": {
-    "views": 15,
+    "views": 18,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -810,9 +810,38 @@
     "url": "https://www.threads.com/@tsaitsaizi.tw/post/Dhrhe_gv_Gw",
     "comments": []
    }
+  },
+  {
+   "date": "2027-01-02#extra",
+   "media": "sale_38933287.mp4",
+   "hook": "站櫃的人專用貼圖",
+   "time": "20:00",
+   "topic": "LINE貼圖",
+   "ig": {
+    "likes": 0,
+    "comments": 1,
+    "url": "https://www.instagram.com/reel/DhsU6vlxdPG/"
+   },
+   "threads": {
+    "views": 0,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0,
+    "url": "https://www.threads.com/@tsaitsaizi.tw/post/DhsU-xlTg18",
+    "comments": []
+   }
   }
  ],
  "notes": [
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
+  "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
   "insights: (#10) Application does not have permission for this action",
@@ -1153,7 +1182,7 @@
   "slot_avg_threads_views": {
    "20:00": {
     "posts": 18,
-    "avg": 9.5
+    "avg": 9.6
    },
    "12:30": {
     "posts": 17,
